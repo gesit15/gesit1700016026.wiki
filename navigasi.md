@@ -14,6 +14,7 @@
 ![image](https://user-images.githubusercontent.com/62542630/78006591-687bf000-7367-11ea-961a-630f535d3975.png)
 8. lalu masuk ke halaman-utama.html
 ![image](https://user-images.githubusercontent.com/62542630/78007465-86962000-7368-11ea-93c3-2f280e13dbd5.png)
-9. hasil tampilan
+9. hasil tampilan 
 ![image](https://user-images.githubusercontent.com/62542630/78007552-a4638500-7368-11ea-8686-21db5077b5e5.png)
 10. push
+![image](https://user-images.githubusercontent.com/62542630/78008598-08d31400-736a-11ea-94bc-1923d66f8d2a.png)
