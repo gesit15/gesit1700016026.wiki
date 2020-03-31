@@ -12,7 +12,6 @@
 ![image](https://user-images.githubusercontent.com/62542630/78006504-4f733f00-7367-11ea-8440-1f77b9f75248.png)
 7. lanjut ke app-routing modile seperti gambar di bawah
 ![image](https://user-images.githubusercontent.com/62542630/78006591-687bf000-7367-11ea-961a-630f535d3975.png)
-8. paste kan import yang tadi kita copy
-9. lalu masuk ke app.component
-10. hasil tampilan
-11. push
+8. lalu masuk ke app.component
+9. hasil tampilan
+10. push
