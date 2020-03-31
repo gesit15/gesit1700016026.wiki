@@ -12,6 +12,8 @@
 ![image](https://user-images.githubusercontent.com/62542630/78006504-4f733f00-7367-11ea-8440-1f77b9f75248.png)
 7. lanjut ke app-routing modile seperti gambar di bawah
 ![image](https://user-images.githubusercontent.com/62542630/78006591-687bf000-7367-11ea-961a-630f535d3975.png)
-8. lalu masuk ke app.component
+8. lalu masuk ke halaman-utama.html
+![image](https://user-images.githubusercontent.com/62542630/78007465-86962000-7368-11ea-93c3-2f280e13dbd5.png)
 9. hasil tampilan
+![image](https://user-images.githubusercontent.com/62542630/78007552-a4638500-7368-11ea-8686-21db5077b5e5.png)
 10. push
